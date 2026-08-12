@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>M. Sai Simha Reddy — Campus TA | Deloitte</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --ink: #0F1923;
+  --ink-light: #374151;
+  --muted: #6B7280;
+  --border: #E5E7EB;
+  --surface: #F9FAFB;
+  --white: #FFFFFF;
+  --green: #00703C;
+  --green-light: #E8F5EF;
+  --green-mid: #C6E6D5;
+  --green-dark: #005A30;
+  --accent: #1A56A0;
+  --accent-light: #EBF2FB;
+}
+
+html { font-size: 16px; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--white);
+  color: var(--ink);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 48px 40px 60px;
+}
+
+/* HEADER */
+.header {
+  border-bottom: 1.5px solid var(--ink);
+  padding-bottom: 24px;
+  margin-bottom: 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+}
+
+.header-left {}
+
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--green);
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.name {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  font-weight: 500;
+  color: var(--ink);
+  line-height: 1.15;
+}
+
+.title-line {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 5px;
+  letter-spacing: 0.01em;
+}
+
+.header-right {
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.contact-line {
+  font-size: 12px;
+  color: var(--ink-light);
+  line-height: 1.8;
+}
+
+.contact-line a {
+  color: var(--green-dark);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.target-badge {
+  display: inline-block;
+  background: var(--green);
+  color: var(--white);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 3px;
+  margin-top: 8px;
+}
+
+/* INTRO STATEMENT */
+.intro {
+  background: var(--green-light);
+  border-left: 3px solid var(--green);
+  padding: 16px 20px;
+  border-radius: 0 6px 6px 0;
+  margin-bottom: 32px;
+}
+
+.intro p {
+  font-size: 13.5px;
+  color: var(--ink-light);
+  line-height: 1.75;
+}
+
+.intro strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* SECTION LABELS */
+.section-label {
+  font-size: 9.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 600;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.section-label::after {
+  content: '';
+  flex: 1;
+  height: 0.5px;
+  background: var(--border);
+}
+
+/* PROOF STRIP */
+.proof-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.proof-card {
+  background: var(--surface);
+  border: 0.5px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 12px;
+  text-align: center;
+}
+
+.proof-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--green-dark);
+  line-height: 1;
+}
+
+.proof-label {
+  font-size: 10.5px;
+  color: var(--muted);
+  margin-top: 5px;
+  line-height: 1.4;
+}
+
+/* JD MATCH TABLE */
+.match-section {
+  margin-bottom: 32px;
+}
+
+.match-row {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 0;
+  border-bottom: 0.5px solid var(--border);
+}
+
+.match-row:first-child {
+  border-top: 0.5px solid var(--border);
+}
+
+.match-jd {
+  padding: 14px 16px 14px 0;
+  border-right: 0.5px solid var(--border);
+}
+
+.jd-tag {
+  font-size: 10px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--green);
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.jd-req {
+  font-size: 12.5px;
+  color: var(--ink-light);
+  line-height: 1.5;
+}
+
+.match-proof {
+  padding: 14px 0 14px 16px;
+}
+
+.proof-point {
+  font-size: 12.5px;
+  color: var(--ink);
+  line-height: 1.55;
+  font-weight: 500;
+}
+
+.proof-sub {
+  font-size: 11.5px;
+  color: var(--muted);
+  margin-top: 3px;
+  line-height: 1.5;
+}
+
+/* TWO-COL GRID */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.skill-card {
+  background: var(--surface);
+  border: 0.5px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+
+.skill-card-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.skill-card-title .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--green);
+  flex-shrink: 0;
+}
+
+.skill-list {
+  list-style: none;
+}
+
+.skill-list li {
+  font-size: 11.5px;
+  color: var(--ink-light);
+  line-height: 1.6;
+  padding-left: 10px;
+  position: relative;
+}
+
+.skill-list li::before {
+  content: '–';
+  position: absolute;
+  left: 0;
+  color: var(--muted);
+}
+
+/* TOOLS ROW */
+.tools-row {
+  margin-bottom: 32px;
+}
+
+.tool-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.chip {
+  font-size: 11px;
+  padding: 4px 11px;
+  border-radius: 20px;
+  background: var(--green-light);
+  border: 0.5px solid var(--green-mid);
+  color: var(--green-dark);
+  font-weight: 500;
+}
+
+.chip.secondary {
+  background: var(--surface);
+  border-color: var(--border);
+  color: var(--ink-light);
+}
+
+/* ROLE REFS */
+.roles-box {
+  background: var(--accent-light);
+  border: 0.5px solid #BDD3EE;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-bottom: 32px;
+}
+
+.roles-box-title {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.role-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 7px 0;
+  border-bottom: 0.5px solid #D1E3F5;
+  font-size: 12.5px;
+}
+
+.role-row:last-child { border-bottom: none; }
+
+.role-id {
+  font-family: 'Inter', monospace;
+  font-size: 11px;
+  color: var(--accent);
+  font-weight: 600;
+  white-space: nowrap;
+  padding: 2px 7px;
+  background: var(--white);
+  border: 0.5px solid #BDD3EE;
+  border-radius: 4px;
+}
+
+.role-title {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.role-meta {
+  color: var(--muted);
+  font-size: 11.5px;
+  margin-top: 1px;
+}
+
+/* ASK */
+.ask-box {
+  border: 1.5px solid var(--green);
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin-bottom: 32px;
+}
+
+.ask-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--green-dark);
+  margin-bottom: 10px;
+}
+
+.ask-body {
+  font-size: 13px;
+  color: var(--ink-light);
+  line-height: 1.75;
+}
+
+.ask-body strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* FOOTER */
+.footer {
+  border-top: 0.5px solid var(--border);
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.footer-links {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.footer-links a {
+  color: var(--green-dark);
+  text-decoration: none;
+  font-weight: 500;
+  margin-left: 14px;
+}
+
+@media print {
+  .page { padding: 32px 28px; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="header-left">
+      <div class="eyebrow">Campus Talent Acquisition</div>
+      <div class="name">M. Sai Simha Reddy</div>
+      <div class="title-line">Senior TA Manager &nbsp;|&nbsp; University Recruiting &nbsp;|&nbsp; Program Management</div>
+    </div>
+    <div class="header-right">
+      <div class="contact-line">
+        simhareddy8563@gmail.com<br>
+        +91 91644 75747<br>
+        <a href="https://linkedin.com/in/m-sai-simha-reddy">linkedin.com/in/m-sai-simha-reddy</a>
+      </div>
+      <span class="target-badge">Deloitte — Campus TA</span>
+    </div>
+  </div>
+
+  <!-- INTRO -->
+  <div class="intro">
+    <p>
+      Campus hiring is the core of what I have done for six years. <strong>300+ college relationships, 150+ offline campus drives, and 28,000+ candidates assessed</strong> across nationally ranked institutions. I have designed and run end-to-end campus programs at scale, covering assessment infrastructure, TPO relationship management, batch offer management, and hiring data reporting. Hyderabad-based, immediate joiner.
+    </p>
+  </div>
+
+  <!-- PROOF STRIP -->
+  <div class="section-label">By the numbers</div>
+  <div class="proof-strip">
+    <div class="proof-card">
+      <div class="proof-num">300+</div>
+      <div class="proof-label">Colleges in active<br>campus network</div>
+    </div>
+    <div class="proof-card">
+      <div class="proof-num">150+</div>
+      <div class="proof-label">Offline campus drives<br>executed nationally</div>
+    </div>
+    <div class="proof-card">
+      <div class="proof-num">28,000+</div>
+      <div class="proof-label">Candidates assessed<br>in a single cycle</div>
+    </div>
+    <div class="proof-card">
+      <div class="proof-num">95-99%</div>
+      <div class="proof-label">Offer-to-join rate<br>across enterprise accounts</div>
+    </div>
+  </div>
+
+  <!-- JD MATCH TABLE -->
+  <div class="section-label">JD requirement match</div>
+  <div class="match-section">
+
+    <div class="match-row">
+      <div class="match-jd">
+        <div class="jd-tag">End-to-end campus recruiting</div>
+        <div class="jd-req">Hiring rosters, campus events, candidate selection, offers, internship-to-FTE conversion</div>
+      </div>
+      <div class="match-proof">
+        <div class="proof-point">150+ drives. Full lifecycle owned end-to-end.</div>
+        <div class="proof-sub">JD calibration, sourcing, assessment, interview coordination, offer management, and post-joining confirmation. Delivered 80-offer batch programs at 93% O2J within one month. Ran recurring 160+ offer cycles at 95% O2J with 7-day end-to-end turnaround.</div>
+      </div>
+    </div>
+
+    <div class="match-row">
+      <div class="match-jd">
+        <div class="jd-tag">Campus and TPO relationships</div>
+        <div class="jd-req">Build and maintain relationships with campuses, TPOs, student organizations, internal stakeholders</div>
+      </div>
+      <div class="match-proof">
+        <div class="proof-point">200+ college PC and TPO network managed directly.</div>
+        <div class="proof-sub">Coordinator incentive structures, drive scheduling, candidate mobilization, logistics, and post-drive tracking. Reduced campus coordinator onboarding time by 35% through digital templates and automated follow-up.</div>
+      </div>
+    </div>
+
+    <div class="match-row">
+      <div class="match-jd">
+        <div class="jd-tag">Events, interviews and assessments</div>
+        <div class="jd-req">Plan and execute recruiting events, presentations, interviews, assessment processes with vendors</div>
+      </div>
+      <div class="match-proof">
+        <div class="proof-point">Designed and ran assessment infrastructure at scale.</div>
+        <div class="proof-sub">10+ Mega Hiring Drives (largest: 300 candidates, 35+ HR leaders, 50+ offers in one day). Dual-camera AI malpractice-proof proctoring across 300+ campuses. Assessment vendors: HackerRank, Mettl, HirePro, AMCAT, Codility.</div>
+      </div>
+    </div>
+
+    <div class="match-row">
+      <div class="match-jd">
+        <div class="jd-tag">Data, reporting and process metrics</div>
+        <div class="jd-req">Monitor recruiting data, reporting, budgets, process metrics across recruiting systems</div>
+      </div>
+      <div class="match-proof">
+        <div class="proof-point">Looker Studio dashboards and HubSpot CRM funnels built from scratch.</div>
+        <div class="proof-sub">Pipeline health, offer acceptance rate, time-to-fill, and hiring funnel conversion tracked in real time across the full team. CTC benchmarking and compensation packaging guidance designed for fresher roles across multiple hiring cycles.</div>
+      </div>
+    </div>
+
+    <div class="match-row">
+      <div class="match-jd">
+        <div class="jd-tag">Campus brand and strategic initiatives</div>
+        <div class="jd-req">School outreach, brand-building, stakeholder communications, interviewer enablement, special projects</div>
+      </div>
+      <div class="match-proof">
+        <div class="proof-point">Built employer branding infrastructure at national scale.</div>
+        <div class="proof-sub">330+ HR and TA community, 9 national meetups, 22+ leadership podcast episodes, National Talent Challenge 2024 engaging 30,000+ students. Interviewer enablement frameworks and structured evaluation rubrics designed for panel interviewers across multiple hiring programs.</div>
+      </div>
+    </div>
+
+    <div class="match-row">
+      <div class="match-jd">
+        <div class="jd-tag">Multiple hiring tracks</div>
+        <div class="jd-req">Business and engineering campuses, internship programs, full-time conversion planning</div>
+      </div>
+      <div class="match-proof">
+        <div class="proof-point">Ran parallel B-school, engineering, and fresher tech tracks simultaneously.</div>
+        <div class="proof-sub">35+ MBA campus hires alongside IIT/NIT/IIIT senior tech hiring within the same recruiting cycle. Structured batch pipelines for tech freshers and experienced lateral roles managed in parallel without process overlap.</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- TWO-COL SKILLS -->
+  <div class="section-label">What I bring</div>
+  <div class="two-col">
+    <div class="skill-card">
+      <div class="skill-card-title"><span class="dot"></span>Assessment and Evaluation</div>
+      <ul class="skill-list">
+        <li>Offline proctored assessments at 28,000+ candidate scale</li>
+        <li>Dual-camera AI malpractice-proof protocols</li>
+        <li>Competency-based screening across Sales, Tech, Operations</li>
+        <li>Technical interview frameworks: DSA, full-stack, system design</li>
+      </ul>
+    </div>
+    <div class="skill-card">
+      <div class="skill-card-title"><span class="dot"></span>Program Management</div>
+      <ul class="skill-list">
+        <li>Annual hiring roadmaps and governance structures</li>
+        <li>SLA-driven execution: 2-3 month cycles reduced to 10 days</li>
+        <li>Operating models for consistent early-careers delivery</li>
+        <li>GROW model coaching and team performance frameworks</li>
+      </ul>
+    </div>
+    <div class="skill-card">
+      <div class="skill-card-title"><span class="dot"></span>Stakeholder Management</div>
+      <ul class="skill-list">
+        <li>Hiring manager partnering: intake, calibration, offer closure</li>
+        <li>TPO and placement cell coordination at 200+ institutions</li>
+        <li>CXO-level relationships: CHROs, Heads of TA, HRBPs</li>
+        <li>Cross-functional delivery with vendors and panel interviewers</li>
+      </ul>
+    </div>
+    <div class="skill-card">
+      <div class="skill-card-title"><span class="dot"></span>AI and Automation</div>
+      <ul class="skill-list">
+        <li>4 Custom GPTs in production for recruiting operations</li>
+        <li>Gemini AI screening: 90% reduction in manual effort</li>
+        <li>N8N and Make.com workflow automation</li>
+        <li>Looker Studio real-time dashboards for team visibility</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- TOOLS -->
+  <div class="section-label">Tools and platforms</div>
+  <div class="tools-row">
+    <div class="tool-chips">
+      <span class="chip">HubSpot CRM</span>
+      <span class="chip">Looker Studio</span>
+      <span class="chip">HackerRank</span>
+      <span class="chip">Mettl</span>
+      <span class="chip">HirePro</span>
+      <span class="chip">AMCAT</span>
+      <span class="chip">LinkedIn Recruiter</span>
+      <span class="chip">Darwinbox</span>
+      <span class="chip secondary">TurboHire</span>
+      <span class="chip secondary">N8N</span>
+      <span class="chip secondary">Make.com</span>
+      <span class="chip secondary">Google Apps Script</span>
+      <span class="chip secondary">Fireflies</span>
+      <span class="chip secondary">Microsoft Teams</span>
+      <span class="chip secondary">Google Sheets MIS</span>
+    </div>
+  </div>
+
+  <!-- WHY DELOITTE -->
+  <div class="section-label">Why Deloitte specifically</div>
+  <div class="intro" style="margin-bottom:32px;">
+    <p>
+      Deloitte's campus TA model operates at a scale and complexity that genuinely interests me. Managing simultaneous hiring tracks across business and engineering campuses, coordinating with internal business leaders while running structured assessment programs, and maintaining candidate experience at that volume requires exactly the kind of program discipline I have built over six years. I also understand that campus hiring at a professional services firm carries a different standard, where every candidate interaction reflects the brand. That is a standard I have held myself to, and I want to bring it inside.
+    </p>
+  </div>
+
+  <!-- OPEN ROLES -->
+  <div class="section-label">Open roles I am applying for</div>
+  <div class="roles-box">
+    <div class="roles-box-title">Deloitte India — Talent Acquisition, Campus Hiring</div>
+    <div class="role-row">
+      <span class="role-id">361813</span>
+      <div>
+        <div class="role-title">Specialist Deputy Manager, Talent Acquisition</div>
+        <div class="role-meta">7-8 years required &nbsp;|&nbsp; Hyderabad &nbsp;|&nbsp; Campus Recruiting</div>
+      </div>
+    </div>
+    <div class="role-row">
+      <span class="role-id">352016</span>
+      <div>
+        <div class="role-title">Specialist Assistant Manager, Talent Acquisition</div>
+        <div class="role-meta">6-7 years required &nbsp;|&nbsp; Hyderabad &nbsp;|&nbsp; Campus Recruiting</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ASK -->
+  <div class="ask-box">
+    <div class="ask-title">Why I am reaching out</div>
+    <div class="ask-body">
+      I have applied for both roles above and believe my background maps directly to what Deloitte's campus TA team needs. If these roles are on your radar or you are able to facilitate a referral internally, I would welcome a brief conversation to discuss fit. I am an immediate joiner based in Hyderabad with no notice period.
+      <br><br>
+      <strong>Simha Reddy &nbsp;|&nbsp; +91 91644 75747 &nbsp;|&nbsp; simhareddy8563@gmail.com</strong>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <div class="footer-name">M. Sai Simha Reddy</div>
+    <div class="footer-links">
+      Hyderabad &nbsp;|&nbsp; Immediate Joiner
+      <a href="https://linkedin.com/in/m-sai-simha-reddy">LinkedIn</a>
+      <a href="mailto:simhareddy8563@gmail.com">Email</a>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
